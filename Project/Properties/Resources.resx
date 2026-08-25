@@ -1,0 +1,244 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="Me" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Me.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Female" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Female.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="user61" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\user61.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_00000000dbc47246b2f3bc3f2ba3905d1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_00000000dbc47246b2f3bc3f2ba3905d1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_000000009f9472468b4cf3fe2f68272b1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_000000009f9472468b4cf3fe2f68272b1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_000000007bdc71fda98f10ab8ab47d42" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_000000007bdc71fda98f10ab8ab47d42.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_00000000a91872468043a06d65e97cb0" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_00000000a91872468043a06d65e97cb0.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="user63" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\user62.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_000000009f9472468b4cf3fe2f68272b" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_000000009f9472468b4cf3fe2f68272b.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_00000000803c71f48dcbbd69f1105d3f" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_00000000803c71f48dcbbd69f1105d3f.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ClientPictureTodelete" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\ClientPictureTodelete2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ChatGPT Image Jun 15, 2026, 11_52_55 PM" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\ChatGPT Image Jun 15, 2026, 11_52_55 PM.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_000000005954724681b2e51c9bc015c1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_000000005954724681b2e51c9bc015c1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_00000000dbc47246b2f3bc3f2ba3905d" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_00000000dbc47246b2f3bc3f2ba3905d.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="20260323_143455" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\20260323_143455.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_00000000e8d072468dc42dbf6fd879b1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_00000000e8d072468dc42dbf6fd879b1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="canva-camera-instagram-vector-icon-MAEWCuDkybw" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\canva-camera-instagram-vector-icon-MAEWCuDkybw.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_00000000217c71f4a7c66dfbef550e9d" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_00000000217c71f4a7c66dfbef550e9d.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_000000008e347246aa4bbec8c28c2d56 (1)" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_000000008e347246aa4bbec8c28c2d56 (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ChatGPT Image Jun 15, 2026, 11_43_38 PM (4)" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\ChatGPT Image Jun 15, 2026, 11_43_38 PM (4).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_00000000cfc0720aa86347f31811b05d" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_00000000cfc0720aa86347f31811b05d.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_000000008f2071fd935899a1f7b8191e" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_000000008f2071fd935899a1f7b8191e.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_00000000817471f4a34ea045d92034de" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_00000000817471f4a34ea045d92034de.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="user62" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\user6.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_000000006f0471f8bdbf8b54ba62d8b5" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_000000006f0471f8bdbf8b54ba62d8b5.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="user6" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\user6.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ClientPictureTodelete1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\ClientPictureTodelete1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_00000000971c7243b68868c602e992f9" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_00000000971c7243b68868c602e992f9.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_00000000c56c724697894992b9c40c0a1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_00000000c56c724697894992b9c40c0a1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_00000000416071f481525c2624963666" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_00000000416071f481525c2624963666.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_00000000651871f48b916457f81f19b5" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_00000000651871f48b916457f81f19b5.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_000000001c6871f4b2387bafb3629107" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_000000001c6871f4b2387bafb3629107.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_00000000c56c724697894992b9c40c0a" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_00000000c56c724697894992b9c40c0a.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_00000000416071f481525c26249636661" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_00000000416071f481525c26249636661.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_00000000609c7246a9173498b6270bd9" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_00000000609c7246a9173498b6270bd9.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_00000000ba1471fd91be70a4d033c08b" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_00000000ba1471fd91be70a4d033c08b.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="تعليق توضيحي 2026-06-09 223924" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\تعليق توضيحي 2026-06-09 223924.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_00000000db5c71f4a5cb7e5b330cec791" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_00000000db5c71f4a5cb7e5b330cec791.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ChatGPT Image Jun 16, 2026, 12_04_16 AM (1)" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\ChatGPT Image Jun 16, 2026, 12_04_16 AM (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_00000000db5c71f4a5cb7e5b330cec79" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_00000000db5c71f4a5cb7e5b330cec79.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="file_00000000a6d0720aa264f5931935caa6" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\file_00000000a6d0720aa264f5931935caa6.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+</root>
