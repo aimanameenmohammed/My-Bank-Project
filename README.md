@@ -222,7 +222,7 @@ The following screenshots demonstrate the main parts of the application.
 
 ---
 
-🏗️ Architecture
+#🏗️ Architecture
 
 The application follows Three-Tier Architecture to separate responsibilities and keep the code organized and maintainable.
 
