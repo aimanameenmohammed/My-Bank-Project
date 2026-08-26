@@ -153,50 +153,39 @@ The authentication module provides:
 * 🟢 Active/Inactive user validation
 
 ---
+## 📸 Screenshots
 
-# 🖼️ Screenshots
+<details>
+<summary>▶️ View All Screenshots</summary>
 
-The following screenshots demonstrate the main parts of the application.
+### 🔐 Login
+![Login](docs/Images/Login.png)
 
-## 🔐 Login
+### 👤 Manage Clients
+![Manage Clients](docs/Images/ManageClient.png)
 
-<p align="center">
-  <img src="docs/Images/Login.png" alt="Bank Management System Login" width="850">
-</p>
+### 👥 Manage Users
+![Manage Users](docs/Images/ManageUsers.png)
 
----
+### 💰 Currency Management
+![Currency Management](docs/Images/CurrencyManagement.png)
 
-## 🏠 Main Menu
+### 💱 Currency Exchange
+![Currency Exchange](docs/Images/CurrencyExchange.png)
 
-<p align="center">
-  <img src="docs/Images/MainMenuScreen.png" alt="Main Menu" width="850">
-</p>
+### 💳 Transactions Management
+![Transactions Management](docs/Images/TransactionsManagementScreen.png)
 
----
+### 🏠 Main Menu
+![Main Menu](docs/Images/MainMenuScreen.png)
 
-## 👤 Manage Clients
+### ➕ Add User
+![Add User](docs/Images/AddUserScreen.png)
 
-<p align="center">
-  <img src="docs/Images/ManageClient.png" alt="Manage Clients" width="850">
-</p>
+### 📝 Login Register
+![Login Register](docs/Images/LoginRegister.png)
 
----
-
-## 👨‍💼 Manage Users
-
-<p align="center">
-  <img src="docs/Images/ManageUsers.png" alt="Manage Users" width="850">
-</p>
-
----
-
-## ➕ Add User
-
-<p align="center">
-  <img src="docs/Images/AddUserScreen.png" alt="Add User" width="850">
-</p>
-
----
+</details>
 
 ## 💱 Currency Management
 
