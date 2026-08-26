@@ -236,6 +236,7 @@ flowchart TD
     UI --> BL
     BL --> DAL
     DAL --> DB
+```
 
 ### 🖥️ Presentation Layer
 
