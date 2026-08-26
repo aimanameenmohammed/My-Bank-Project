@@ -18,7 +18,7 @@ namespace BusinessLayer
         enMode _Mode;
 
         public int ID { get; set; }
-        public string CountryName { get; set; }
+        public int CountryID { get; set; }
         public string CurrencyCode { get; set; }
         public string CurrencyName { get; set; }
         public decimal BuyRate { get; set; }
@@ -30,15 +30,14 @@ namespace BusinessLayer
 
 
 
-        private clsCurrencyExchange(int ID, string ImagePath, string currencyName, string CountryName, string CurrencyCode, decimal BuyRate, decimal SellRate, DateTime LastUpdate)
+        private clsCurrencyExchange(int ID, string currencyName, int CountryID, string CurrencyCode, decimal BuyRate, decimal SellRate, DateTime LastUpdate)
         {
 
 
             this.ID = ID;
-            this.CountryName = CountryName;
+            this.CountryID = CountryID;
             this.CurrencyCode = CurrencyCode;
             this.CurrencyName = currencyName;
-            this.ImagePath = ImagePath;
             this.BuyRate = BuyRate;
             this.SellRate = SellRate;
             this.LastUpdate = LastUpdate;
@@ -72,7 +71,7 @@ namespace BusinessLayer
             this.SellRate = 0;
             this.BuyRate = 0;
             this.ImagePath = "";
-            this.CountryName = "";
+            this.CountryID =-1;
             this.LastUpdate = DateTime.Now;
             _Mode = enMode.Addnew;
 
@@ -89,13 +88,13 @@ namespace BusinessLayer
         private bool _Addnew()
         {
 
-            this.ID = clsCurrencyExchangesDataAccess.AddNewCurrencyExchage(this.CurrencyCode, this.ImagePath, this.CountryName, this.CurrencyName, this.BuyRate, this.SellRate);
+            this.ID = clsCurrencyExchangesDataAccess.AddNewCurrencyExchage(this.CurrencyCode, this.ImagePath, this.CountryID, this.CurrencyName, this.BuyRate, this.SellRate);
             return (this.ID != -1);
         }
         private bool _Update()
         {
 
-            return clsCurrencyExchangesDataAccess.UpdateByCurrencyCode(this.CurrencyCode, this.ImagePath, this.CountryName, this.CurrencyName, this.BuyRate, this.SellRate);
+            return clsCurrencyExchangesDataAccess.UpdateByCurrencyCode(this.CurrencyCode, this.ImagePath, this.CountryID, this.CurrencyName, this.BuyRate, this.SellRate);
         }
 
         public bool Save()
@@ -149,16 +148,15 @@ namespace BusinessLayer
         public static clsCurrencyExchange FindCurrencyExchageByCode(int ID)
         {
 
-            string countryName = "";
+            int countryID = -1;
             string CurrencyName = "";
-            string ImagePath = "";
             decimal BuyRate = 0;
             decimal SellRate = 0;
             string CurrencyCode = "";
             DateTime LastUdpate = DateTime.Now;
 
-            if (clsCurrencyExchangesDataAccess.FindCurrencyByCurrencyID(ref CurrencyCode,ID, ref ImagePath, ref countryName, ref CurrencyName, ref BuyRate, ref SellRate, LastUdpate))
-                return new clsCurrencyExchange(ID, ImagePath, CurrencyName, countryName, CurrencyCode, BuyRate, SellRate, LastUdpate);
+            if (clsCurrencyExchangesDataAccess.FindCurrencyByCurrencyID(ref CurrencyCode,ID, ref countryID, ref CurrencyName, ref BuyRate, ref SellRate, LastUdpate))
+                return new clsCurrencyExchange(ID, CurrencyName, countryID, CurrencyCode, BuyRate, SellRate, LastUdpate);
 
 
 

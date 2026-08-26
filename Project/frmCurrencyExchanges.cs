@@ -274,7 +274,7 @@ namespace MyProjectBankWithDatabase1
 
         private void guna2Button1_Click(object sender, EventArgs e)
         {
-            Form frm = new frmAddCurrency(-1);
+            Form frm = new frmAddCurrency();
             frm.ShowDialog();
             RefreshCurrenciesList();
 

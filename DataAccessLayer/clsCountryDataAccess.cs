@@ -14,7 +14,7 @@ namespace DataAccessLayer
 
 
 
-        public static bool FindCountryByName(string countryName, ref int ID,ref string ImagePath)
+        public static bool FindCountryByName(string countryName, ref int ID,ref string ImagePath,ref string PhoneFormat,ref string PinCode)
         {
 
             bool ISFound=false;
@@ -36,6 +36,8 @@ namespace DataAccessLayer
 
                     ID = (int)Reader["ID"];
                     ImagePath = (string)Reader["ImagePath"];
+                    PhoneFormat = (string)Reader["PhoneFormat"];
+                    PinCode = (string)Reader["PinCode"];
                     ISFound = true; 
 
                 }
@@ -90,7 +92,7 @@ namespace DataAccessLayer
         }
 
 
-        public static bool FindCountryByID(ref string countryName,  int ID,ref string ImagePath)
+        public static bool FindCountryByID(ref string countryName,  int ID,ref string ImagePath,ref string PhoneFormat,ref string PinCode)
         {
 
             bool ISFound = false;
@@ -112,6 +114,8 @@ namespace DataAccessLayer
 
                     countryName = (string)Reader["Name"];
                     ImagePath = (string)Reader["ImagePath"];
+                    PhoneFormat = (string)Reader["PhoneFormat"];
+                    PinCode = (string)Reader["PinCode"];
                     ISFound = true;
 
                 }

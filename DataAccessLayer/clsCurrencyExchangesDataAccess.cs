@@ -126,15 +126,13 @@ from CurrencyExchanges join Countries on CurrencyExchanges.CountryID=Countries.I
 
 
 
-        public static bool FindCurrencyByCurrencyID(ref string Code,  int ID, ref string ImagePath, ref string CountryName, ref string currencyName, ref decimal BuyRate, ref decimal SellRate,DateTime LastUpdate)
+        public static bool FindCurrencyByCurrencyID(ref string Code,  int ID, ref int CountryID, ref string currencyName, ref decimal BuyRate, ref decimal SellRate,DateTime LastUpdate)
         {
 
             bool ISFound = false;
 
             string query = @"
-select CurrencyExchanges.ID,Countries.ImagePath,Countries.Name as CountryName,CurrencyExchanges.Name as
-CurrencyName,CurrencyExchanges.Code,CurrencyExchanges.BuyRate,CurrencyExchanges.SellRate,CurrencyExchanges.LastUpdate
-from CurrencyExchanges join Countries on CurrencyExchanges.CountryID=Countries.ID
+select * from CurrencyExchanges
 where CurrencyExchanges.ID=@ID
 
 ";
@@ -160,10 +158,9 @@ where CurrencyExchanges.ID=@ID
                     ISFound = true;
 
                     ID = (int)Reader["ID"];
-                    ImagePath = (string)Reader["ImagePath"];
-                    currencyName = (string)Reader["CurrencyName"];
+                    CountryID = (int)Reader["CountryID"];
+                    currencyName = (string)Reader["Name"];
                     Code = (string)Reader["Code"];
-                    CountryName = (string)Reader["CountryName"];
                     BuyRate = (decimal)Reader["BuyRate"];
                     SellRate = (decimal)Reader["SellRate"];
                     LastUpdate = (DateTime)Reader["LastUpdate"];
@@ -186,17 +183,14 @@ where CurrencyExchanges.ID=@ID
 
             return ISFound;
         }
-        public static bool UpdateByCurrencyCode(string Code, string ImagePath, string CountryName, string currencyName,  decimal BuyRate,decimal SellRate)
+        public static bool UpdateByCurrencyCode(string Code, string ImagePath, int CountryID, string currencyName,  decimal BuyRate,decimal SellRate)
         {
 
             int EffectedRows = 0;
 
-            int countryID = clsCountryDataAccess.GetCountryIDByName(CountryName);
-            
-            if (countryID == -1)
-                return false;
+         
 
-            if (!clsCountryDataAccess.UpdateCountryImagepath(countryID, ImagePath))
+            if (!clsCountryDataAccess.UpdateCountryImagepath(CountryID, ImagePath))
                 return false;
 
             string query = @"
@@ -215,7 +209,7 @@ where CurrencyExchanges.ID=@ID
             command.Parameters.AddWithValue("@BuyRate", BuyRate);
             command.Parameters.AddWithValue("@SellRate", SellRate);
             command.Parameters.AddWithValue("@CurrencyName", currencyName);
-            command.Parameters.AddWithValue("@countryID", countryID);
+            command.Parameters.AddWithValue("@countryID", CountryID);
             command.Parameters.AddWithValue("@Date", DateTime.Now);
 
             try
@@ -237,7 +231,7 @@ where CurrencyExchanges.ID=@ID
 
 
         }
-        public static int AddNewCurrencyExchage(string Code, string ImagePath, string CountryName, string currencyName, decimal BuyRate,decimal SellRate)
+        public static int AddNewCurrencyExchage(string Code, string ImagePath, int CountryID, string currencyName, decimal BuyRate,decimal SellRate)
         {
 
             int NewCurrencyID = -1;
@@ -247,10 +241,7 @@ where CurrencyExchanges.ID=@ID
                              select Scope_Identity()";
 
 
-            int countryID = clsCountryDataAccess.GetCountryIDByName(CountryName);
-            if (countryID == -1) return -1;
-
-
+        
 
 
             SqlConnection connection = new SqlConnection(clsDataAccessSettings.ConnectionString);
@@ -261,7 +252,7 @@ where CurrencyExchanges.ID=@ID
             command.Parameters.AddWithValue("@BuyRate", BuyRate);
             command.Parameters.AddWithValue("@SellRate", SellRate);
             command.Parameters.AddWithValue("@CurrencyName", currencyName);
-            command.Parameters.AddWithValue("@CountryID", countryID);
+            command.Parameters.AddWithValue("@CountryID", CountryID);
 
             try
             {

@@ -25,11 +25,13 @@ namespace BusinessLayer
 
         enMode Mode = new enMode();
 
-        private clsCountry(int ID, string CountryName,string ImagePath)
+        private clsCountry(int ID, string CountryName,string ImagePath,string PhoneFormat,string PinCode)
         {
             this.ID = ID;
             this.CountryName = CountryName;
             this.ImagePath = ImagePath;
+            this.PinCode = PinCode;
+            this.PhoneFormat = PhoneFormat;
            
             Mode = enMode.Update;
 
@@ -64,9 +66,11 @@ namespace BusinessLayer
 
             int ID = -1;
             string ImagePath = "";
+            string PinCode = "";
+            string PhoneForamt = "";
 
-            if (clsCountryDataAccess.FindCountryByName(CountryName,ref ID,ref ImagePath))
-                return new clsCountry(ID, CountryName,ImagePath);
+            if (clsCountryDataAccess.FindCountryByName(CountryName,ref ID,ref ImagePath,ref PhoneForamt,ref PinCode))
+                return new clsCountry(ID, CountryName,ImagePath,PhoneForamt,PinCode);
 
             else return null;
 
@@ -79,10 +83,11 @@ namespace BusinessLayer
 
             string CountryName = "";
             string ImagePath = "";
+            string PinCode = "";
+            string PhoneForamt = "";
 
-
-            if (clsCountryDataAccess.FindCountryByID(ref CountryName,ID,ref ImagePath))
-                return new clsCountry(ID, CountryName, ImagePath);
+            if (clsCountryDataAccess.FindCountryByID(ref CountryName,ID,ref ImagePath, ref PhoneForamt, ref PinCode))
+                return new clsCountry(ID, CountryName, ImagePath,PhoneForamt,PinCode);
 
             else return null;
 

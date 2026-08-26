@@ -23,17 +23,30 @@ namespace MyProjectBankWithDatabase1
         enum enMode { AddNew = 0, Update = 1 }
         enMode Mode = new enMode();
 
-        public frmAddCurrency(int ID)
+        public frmAddCurrency()
         {
             InitializeComponent();
-            CurrencyID = ID;
 
-            if (ID == -1)
+            if(clsCurrentUser.Permission==-1)
             {
                 Mode = enMode.AddNew;
             }
             else
-                Mode = enMode.Update;
+            {
+
+                MessageBox.Show("You Don't Have Permission To Add New Currency", "Permission Denied", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                this.Close();
+
+            }
+
+        }
+
+        public frmAddCurrency(int ID)
+        {
+            InitializeComponent();
+            CurrencyID = ID;        
+        
+           Mode = enMode.Update;
 
 
         }
@@ -52,12 +65,15 @@ namespace MyProjectBankWithDatabase1
 
             lbTitle.Text = "Update Currency ( " + CurrencyID + " )";
             _Currency=clsCurrencyExchange.FindCurrencyExchageByCode(CurrencyID);
-            txtAddCountryName.Text = _Currency.CountryName;
+            clsCountry Country = clsCountry.Find(_Currency.CountryID);
+            txtAddCountryName.Text = Country.CountryName;
             txtaddCurrencyName.Text = _Currency.CurrencyName;
+            txtPhoneFormat.Text = Country.PhoneFormat;
+            txtPinCode.Text = Country.PinCode;
             txtCurrencyCode.Text = _Currency.CurrencyCode;
             nmAddBuyRate.Value = _Currency.BuyRate;
             nmAddSellRate.Value = _Currency.SellRate;
-            pbPreviewImage.Load(_Currency.ImagePath);
+            pbPreviewImage.ImageLocation=Country.ImagePath;
             _ImagePath = _Currency.ImagePath;
 
 
@@ -141,13 +157,16 @@ namespace MyProjectBankWithDatabase1
             {
 
 
-
+                clsCountry country;
 
                 if (!clsCountry.ISCountryExists(txtAddCountryName.Text))
                 {
-                    clsCountry country = new clsCountry();
+                     country = new clsCountry();
                     country.CountryName = txtAddCountryName.Text;
                     country.ImagePath = _ImagePath;
+                    country.PhoneFormat = txtPhoneFormat.Text;
+                    country.PinCode = txtPinCode.Text;
+
                     if (!country.Save())
                     {
                         MessageBox.Show("There is Error in Add CountryName ", "Exception", MessageBoxButtons.OK, MessageBoxIcon.Error);
@@ -157,9 +176,13 @@ namespace MyProjectBankWithDatabase1
 
 
                 }
+                else
+                {
+                    country = clsCountry.Find(_Currency.ID);
+                }
 
-                
-                _Currency.CountryName = txtAddCountryName.Text;
+
+                _Currency.CountryID = country.ID;
                 _Currency.CurrencyCode = txtCurrencyCode.Text;
                 _Currency.CurrencyName = txtaddCurrencyName.Text;
                 _Currency.SellRate = Convert.ToDecimal(nmAddSellRate.Value);

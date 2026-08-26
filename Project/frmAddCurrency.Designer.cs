@@ -52,6 +52,10 @@
             this.btnSave = new Guna.UI2.WinForms.Guna2Button();
             this.openFileDialog1 = new System.Windows.Forms.OpenFileDialog();
             this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
+            this.txtPinCode = new Guna.UI2.WinForms.Guna2TextBox();
+            this.label3 = new System.Windows.Forms.Label();
+            this.txtPhoneFormat = new Guna.UI2.WinForms.Guna2TextBox();
+            this.label7 = new System.Windows.Forms.Label();
             this.guna2Panel1.SuspendLayout();
             this.guna2Panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.iconUploadFlag)).BeginInit();
@@ -239,7 +243,7 @@
             this.label23.AutoSize = true;
             this.label23.Font = new System.Drawing.Font("Segoe UI", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label23.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.label23.Location = new System.Drawing.Point(298, 307);
+            this.label23.Location = new System.Drawing.Point(626, 272);
             this.label23.Name = "label23";
             this.label23.Size = new System.Drawing.Size(89, 25);
             this.label23.TabIndex = 101;
@@ -253,7 +257,7 @@
             this.nmAddBuyRate.Cursor = System.Windows.Forms.Cursors.IBeam;
             this.nmAddBuyRate.DecimalPlaces = 2;
             this.nmAddBuyRate.Font = new System.Drawing.Font("Segoe UI Emoji", 12F, System.Drawing.FontStyle.Bold);
-            this.nmAddBuyRate.Location = new System.Drawing.Point(300, 336);
+            this.nmAddBuyRate.Location = new System.Drawing.Point(628, 301);
             this.nmAddBuyRate.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.nmAddBuyRate.Maximum = new decimal(new int[] {
             100000000,
@@ -378,12 +382,80 @@
             // 
             this.errorProvider1.ContainerControl = this;
             // 
+            // txtPinCode
+            // 
+            this.txtPinCode.BorderRadius = 5;
+            this.txtPinCode.Cursor = System.Windows.Forms.Cursors.SizeNWSE;
+            this.txtPinCode.DefaultText = "";
+            this.txtPinCode.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
+            this.txtPinCode.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
+            this.txtPinCode.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.txtPinCode.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.txtPinCode.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.txtPinCode.Font = new System.Drawing.Font("Segoe UI Emoji", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtPinCode.ForeColor = System.Drawing.Color.Black;
+            this.txtPinCode.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.txtPinCode.Location = new System.Drawing.Point(300, 305);
+            this.txtPinCode.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.txtPinCode.Name = "txtPinCode";
+            this.txtPinCode.PlaceholderText = "Pin Code";
+            this.txtPinCode.SelectedText = "";
+            this.txtPinCode.Size = new System.Drawing.Size(252, 36);
+            this.txtPinCode.TabIndex = 109;
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Font = new System.Drawing.Font("Segoe UI Emoji", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.label3.Location = new System.Drawing.Point(299, 279);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(89, 24);
+            this.label3.TabIndex = 108;
+            this.label3.Text = "Pin Code";
+            // 
+            // txtPhoneFormat
+            // 
+            this.txtPhoneFormat.BorderRadius = 5;
+            this.txtPhoneFormat.Cursor = System.Windows.Forms.Cursors.SizeNWSE;
+            this.txtPhoneFormat.DefaultText = "";
+            this.txtPhoneFormat.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
+            this.txtPhoneFormat.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
+            this.txtPhoneFormat.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.txtPhoneFormat.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.txtPhoneFormat.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.txtPhoneFormat.Font = new System.Drawing.Font("Segoe UI Emoji", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtPhoneFormat.ForeColor = System.Drawing.Color.Black;
+            this.txtPhoneFormat.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.txtPhoneFormat.Location = new System.Drawing.Point(300, 393);
+            this.txtPhoneFormat.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.txtPhoneFormat.Name = "txtPhoneFormat";
+            this.txtPhoneFormat.PlaceholderText = "Phone Format";
+            this.txtPhoneFormat.SelectedText = "";
+            this.txtPhoneFormat.Size = new System.Drawing.Size(252, 36);
+            this.txtPhoneFormat.TabIndex = 111;
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.Font = new System.Drawing.Font("Segoe UI Emoji", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label7.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.label7.Location = new System.Drawing.Point(299, 367);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(134, 24);
+            this.label7.TabIndex = 110;
+            this.label7.Text = "Phone Format";
+            // 
             // frmAddCurrency
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(120F, 120F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(912, 468);
+            this.ClientSize = new System.Drawing.Size(921, 468);
+            this.Controls.Add(this.txtPhoneFormat);
+            this.Controls.Add(this.label7);
+            this.Controls.Add(this.txtPinCode);
+            this.Controls.Add(this.label3);
             this.Controls.Add(this.btnCancel);
             this.Controls.Add(this.btnSave);
             this.Controls.Add(this.txtCurrencyCode);
@@ -443,5 +515,9 @@
         private Guna.UI2.WinForms.Guna2Button btnSave;
         private System.Windows.Forms.OpenFileDialog openFileDialog1;
         private System.Windows.Forms.ErrorProvider errorProvider1;
+        private Guna.UI2.WinForms.Guna2TextBox txtPinCode;
+        private System.Windows.Forms.Label label3;
+        private Guna.UI2.WinForms.Guna2TextBox txtPhoneFormat;
+        private System.Windows.Forms.Label label7;
     }
 }
