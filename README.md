@@ -222,13 +222,12 @@ The following screenshots demonstrate the main parts of the application.
 
 ---
 
-#🏗️ Architecture
+# 🏗️ Architecture
 
-The application follows Three-Tier Architecture to separate responsibilities and keep the code organized and maintainable.
+The application follows **Three-Tier Architecture** to separate responsibilities and keep the code organized and maintainable.
 
 ```mermaid
 flowchart TD
-
     UI["🖥️ Presentation Layer<br/>Windows Forms"]
     BL["⚙️ Business Layer<br/>Business Logic"]
     DAL["🗄️ Data Access Layer<br/>ADO.NET"]
