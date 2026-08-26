@@ -226,6 +226,7 @@ The following screenshots demonstrate the main parts of the application.
 
 The application follows Three-Tier Architecture to separate responsibilities and keep the code organized and maintainable.
 
+```mermaid
 flowchart TD
 
     UI["🖥️ Presentation Layer<br/>Windows Forms"]
