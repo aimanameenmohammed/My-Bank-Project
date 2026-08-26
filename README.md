@@ -170,9 +170,6 @@ The authentication module provides:
 ### 💰 Currency Management
 ![Currency Management](docs/Images/CurrencyManagement.png)
 
-### 💱 Currency Exchange
-![Currency Exchange](docs/Images/CurrencyExchange.png)
-
 ### 💳 Transactions Management
 ![Transactions Management](docs/Images/TransactionsManagementScreen.png)
 
