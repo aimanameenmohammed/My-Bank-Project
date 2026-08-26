@@ -187,28 +187,6 @@ The authentication module provides:
 
 </details>
 
-## 💱 Currency Management
-
-<p align="center">
-  <img src="docs/Images/CurrencyManagement.png" alt="Currency Management" width="850">
-</p>
-
----
-
-## 💳 Transactions Management
-
-<p align="center">
-  <img src="docs/Images/TransactionsManagementScreen.png" alt="Transactions Management" width="850">
-</p>
-
----
-
-## 🔐 Login Register
-
-<p align="center">
-  <img src="docs/Images/LoginRegister.png" alt="Login Register" width="850">
-</p>
-
 ---
 
 # 🏗️ Architecture
