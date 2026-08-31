@@ -700,8 +700,6 @@ The project was also presented on LinkedIn, showcasing the development and imple
 
 ---
 
----
-
 # 🚀 Getting Started
 
 ## 1️⃣ Requirements
