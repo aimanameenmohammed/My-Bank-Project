@@ -43,6 +43,7 @@
 - [🛠️ Technologies](#️-technologies)
 - [📂 Project Structure](#-project-structure)
 - [📸 Screenshots](#-screenshots)
+- [🎥 Project Demonstration](#-project-demonstration)
 - [🚀 Getting Started](#-getting-started)
 - [🔐 Demo Login](#-demo-login)
 - [📦 Dependencies](#-dependencies)
@@ -678,6 +679,26 @@ My-Bank-Project-V2.2.0/
 ![Login Register](docs/Images/LoginRegister.png)
 
 </details>
+
+---
+
+# 🎥 Project Demonstration
+
+The project was also presented on LinkedIn, showcasing the development and implementation of **Bank Project V2.2.0** and its transition to a database-driven architecture using **C#, ADO.NET, SQL Server, and Three-Tier Architecture**.
+
+<div align="center">
+
+### 🔗 View the Project Demonstration
+
+<a href="https://www.linkedin.com/posts/aiman-ameen-2548673a8_csharp-dotnet-winforms-activity-7491265475604119552-ZKV0" target="_blank">
+
+**🚀 View Bank Project V2.2.0 on LinkedIn**
+
+</a>
+
+</div>
+
+---
 
 ---
 
