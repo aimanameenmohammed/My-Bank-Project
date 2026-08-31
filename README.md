@@ -1,92 +1,177 @@
-# 🏦 Bank Management System
+# 🏦 Bank Project — V2.2.0
 
-<p align="center">
+<div align="center">
 
-### 💳 A Complete Desktop Banking Management System
+## 💳 Complete Desktop Bank Management System
 
-**Built with C# • .NET Framework • ADO.NET • SQL Server • Three-Tier Architecture**
+**C# • .NET Framework • Windows Forms • ADO.NET • SQL Server • Three-Tier Architecture**
 
 <br>
 
-[![C#](https://img.shields.io/badge/C%23-.NET-blue?logo=csharp)](https://learn.microsoft.com/en-us/dotnet/csharp/)
-[![.NET Framework](https://img.shields.io/badge/.NET%20Framework-4.7.2-purple)](https://dotnet.microsoft.com/)
-[![SQL Server](https://img.shields.io/badge/SQL%20Server-Database-red?logo=microsoftsqlserver)](https://www.microsoft.com/en-us/sql-server)
-[![ADO.NET](https://img.shields.io/badge/Data%20Access-ADO.NET-orange)](https://learn.microsoft.com/en-us/dotnet/framework/data/adonet/)
-[![Architecture](https://img.shields.io/badge/Architecture-Three--Tier-success)](#-architecture)
-[![UI](https://img.shields.io/badge/UI-WinForms-blueviolet)](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/)
-[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+[![C#](https://img.shields.io/badge/C%23-.NET-512BD4?style=for-the-badge&logo=csharp&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/csharp/)
+[![.NET Framework](https://img.shields.io/badge/.NET%20Framework-4.7.2-512BD4?style=for-the-badge&logo=.net&logoColor=white)](https://dotnet.microsoft.com/)
+[![Windows Forms](https://img.shields.io/badge/Windows%20Forms-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/)
+[![ADO.NET](https://img.shields.io/badge/ADO.NET-Data%20Access-orange?style=for-the-badge)](https://learn.microsoft.com/en-us/dotnet/framework/data/adonet/)
+[![SQL Server](https://img.shields.io/badge/SQL%20Server-Database-red?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/en-us/sql-server)
+[![Architecture](https://img.shields.io/badge/Architecture-Three--Tier-success?style=for-the-badge)](#-architecture)
+[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
-</p>
+<br>
+
+**A major evolution of the Bank Project — rebuilt in C# and upgraded from file-based storage to a database-driven banking system using SQL Server, ADO.NET, and Three-Tier Architecture.**
+
+</div>
 
 ---
 
-## 📌 Table of Contents
+## 🧭 Table of Contents
 
-* [📖 About The Project](#-about-the-project)
-* [✨ Features](#-features)
-* [🖼️ Screenshots](#️-screenshots)
-* [🏗️ Architecture](#️-architecture)
-* [🔄 Application Flow](#-application-flow)
-* [🗄️ Database](#️-database)
-* [🛠️ Technologies](#️-technologies)
-* [📂 Project Structure](#-project-structure)
-* [🚀 Getting Started](#-getting-started)
-* [🔐 Demo Login](#-demo-login)
-* [⚙️ Database Configuration](#️-database-configuration)
-* [📦 Dependencies](#-dependencies)
-* [🧠 Concepts Applied](#-concepts-applied)
-* [🎯 Project Goals](#-project-goals)
-* [🔮 Future Improvements](#-future-improvements)
-* [🙏 Special Thanks](#-special-thanks)
-* [📄 License](#-license)
+- [📖 About The Project](#-about-the-project)
+- [🚀 What's New in V2.2.0](#-whats-new-in-v220)
+- [✨ Features](#-features)
+  - [👤 Client Management](#-client-management)
+  - [👥 User Management](#-user-management)
+  - [💰 Banking Transactions](#-banking-transactions)
+  - [💱 Currency Management](#-currency-management)
+  - [🔄 Currency Exchange](#-currency-exchange)
+  - [🔐 Authentication & Login History](#-authentication--login-history)
+  - [🛡️ Permissions & Authorization](#️-permissions--authorization)
+- [🏗️ Architecture](#️-architecture)
+- [🔄 Application Flow](#-application-flow)
+- [🗄️ Database](#️-database)
+- [⚡ Automatic Database Initialization](#-automatic-database-initialization)
+- [🛠️ Technologies](#️-technologies)
+- [📂 Project Structure](#-project-structure)
+- [📸 Screenshots](#-screenshots)
+- [🚀 Getting Started](#-getting-started)
+- [🔐 Demo Login](#-demo-login)
+- [📦 Dependencies](#-dependencies)
+- [🧠 Concepts Applied](#-concepts-applied)
+- [🎯 Project Goals](#-project-goals)
+- [🔄 Project Evolution](#-project-evolution)
+- [📅 Development Timeline](#-development-timeline)
+- [🎓 Learning Journey](#-learning-journey)
+- [🔮 Future Improvements](#-future-improvements)
+- [🙏 Special Thanks](#-special-thanks)
+- [📄 License](#-license)
+- [👨‍💻 Author](#-author)
 
 ---
 
 # 📖 About The Project
 
-**Bank Management System** is a complete desktop banking application developed using **C# Windows Forms**, **ADO.NET**, and **SQL Server**.
+**Bank Project V2.2.0** is a complete desktop banking management system developed using:
 
-The project was created as a practical implementation of programming, Object-Oriented Programming, database design, ADO.NET, and **Three-Tier Architecture** concepts.
+- **C#**
+- **.NET Framework 4.7.2**
+- **Windows Forms**
+- **ADO.NET**
+- **SQL Server**
+- **Three-Tier Architecture**
 
-The main objective was to build a realistic banking system that brings multiple concepts together in one structured application.
+This version represents a major milestone in the evolution of the Bank Project.
 
-The application allows users to manage:
+The project evolved from earlier C++ versions and was later rebuilt using C#. In V2.1.0, the project was implemented as a C# Windows Forms application using file-based storage.
 
-* 👤 Clients
-* 👨‍💼 System Users
-* 💱 Currencies
-* 🔄 Currency Exchange Operations
-* 💰 Deposits
-* 💸 Withdrawals
-* 🔁 Transfers
-* 🔐 Login & Login History
+In **V2.2.0**, the system takes a major step forward by introducing **SQL Server**, **ADO.NET**, and **Three-Tier Architecture**.
 
-The project also includes an **automatic database initialization mechanism**, making the setup process easier for developers who clone the repository.
+The application brings together client management, user management, authentication, permissions, banking transactions, currency management, currency exchange, and login history in one structured desktop system.
+
+---
+
+# 🚀 What's New in V2.2.0
+
+V2.2.0 is a major architectural and database upgrade rather than simply a visual update.
+
+### 🔄 From V2.1.0
+
+```text
+C#
+ │
+ ▼
+Windows Forms
+ │
+ ▼
+OOP
+ │
+ ▼
+File-Based Storage
+````
+
+### 🚀 To V2.2.0
+
+```text
+C#
+ │
+ ▼
+Windows Forms
+ │
+ ▼
+Three-Tier Architecture
+ │
+ ├── Presentation Layer
+ │
+ ├── Business Layer
+ │
+ └── Data Access Layer
+          │
+          ▼
+       ADO.NET
+          │
+          ▼
+      SQL Server
+```
+
+### 🔥 Major Improvements
+
+* 🗄️ Migrated from file-based storage to SQL Server
+* 🔌 Added database access using ADO.NET
+* 🏗️ Implemented Three-Tier Architecture
+* 🧩 Separated Presentation, Business, and Data Access responsibilities
+* 🔐 Database-driven authentication
+* 👤 Database-driven client management
+* 👥 Database-driven user management
+* 💰 Database-backed banking transactions
+* 💱 Database-backed currency management
+* 🔄 Currency exchange history
+* 📝 Login history
+* 🗑️ Soft Delete for clients
+* 🟢 Activate / Deactivate users
+* 🛡️ Permission-based access
+* ⚡ Automatic database initialization
 
 ---
 
 # ✨ Features
 
-## 👤 Manage Clients
+## 👤 Client Management
 
-Complete client management functionality:
+The system provides complete client management functionality.
 
-* ➕ Add new clients
-* 📋 Display client information
+### Includes
+
+* ➕ Add clients
+* 📋 Display clients
 * ✏️ Update client information
-* 🔍 Search clients
-* 🗑️ Soft Delete
+* 🔎 Search clients
+* 🗑️ Soft Delete clients
 * 🧾 Preserve historical records
+* 🔢 Validate unique information
+* 🖼️ Manage client images
 
-### Why Soft Delete?
+### Soft Delete
 
-Instead of permanently removing important client records, the system can deactivate/remove them logically while preserving the underlying data and transaction history.
+Instead of permanently deleting important client information, the system uses a logical deletion approach.
+
+This helps preserve historical records and transaction-related information while preventing deleted clients from being treated as active records.
 
 ---
 
-## 👨‍💼 Manage Users
+# 👥 User Management
 
-The system provides complete user management:
+The system provides complete management of application users.
+
+### Includes
 
 * ➕ Add users
 * 📋 Display users
@@ -94,26 +179,120 @@ The system provides complete user management:
 * 🟢 Activate users
 * 🔴 Deactivate users
 * 🔐 Manage permissions
-* 👤 Track user activity
+* 👤 Track the current logged-in user
+
+### User Status
+
+```text
+🟢 Active
+🔴 Inactive
+```
+
+An inactive user cannot continue using the application as an active authenticated user.
 
 ---
 
-## 💱 Currency Management
+# 💰 Banking Transactions
 
-Manage currencies and their exchange rates:
+The core banking module supports the main financial operations.
 
-* ➕ Add currencies
-* ✏️ Update currency information
+## 💵 Deposit
+
+Allows funds to be added to a client's account.
+
+```text
+Client
+  ↓
+Account
+  ↓
+Deposit Amount
+  ↓
+Validate
+  ↓
+Update Balance
+```
+
+---
+
+## 💸 Withdraw
+
+Allows funds to be withdrawn from a client's account.
+
+The system validates the available balance before completing the operation.
+
+```text
+Client
+  ↓
+Account
+  ↓
+Withdraw Amount
+  ↓
+Check Balance
+  ↓
+Update Balance
+```
+
+---
+
+## 🔁 Transfer
+
+Allows money to be transferred between clients.
+
+```text
+Sender
+   │
+   ▼
+Validate Balance
+   │
+   ▼
+Transfer Amount
+   │
+   ├──────────────┐
+   ▼              ▼
+Decrease       Increase
+Sender         Receiver
+Balance        Balance
+   │              │
+   └──────┬───────┘
+          ▼
+   Save Transfer
+      History
+```
+
+Transfer information is stored in the database to preserve transaction history.
+
+---
+
+# 💱 Currency Management
+
+The system provides database-driven currency management.
+
+### Currency Information
+
+Each currency can contain:
+
+* 🌍 Country
+* 💱 Currency Name
+* 🔤 Currency Code
 * 💵 Buy Rate
 * 💰 Sell Rate
-* 📋 Display available currencies
-* 🔄 Update exchange rates
+
+### Management Operations
+
+* ➕ Add currencies
+* 📋 Display currencies
+* ✏️ Update currency information
+* 🔎 Search currencies
+* 💵 Manage Buy Rate
+* 💰 Manage Sell Rate
 
 ---
 
-## 🔄 Currency Exchange
+# 🔄 Currency Exchange
 
-The system supports currency exchange operations:
+The system supports currency exchange operations.
+
+### Includes
 
 * 💵 Buy Currency
 * 💰 Sell Currency
@@ -121,80 +300,60 @@ The system supports currency exchange operations:
 * 🧾 Record exchange operations
 * 📚 Maintain exchange history
 
----
-
-## 💳 Banking Transactions
-
-The core banking module supports:
-
-### 💰 Deposit
-
-Add funds to a client's account.
-
-### 💸 Withdraw
-
-Withdraw funds from a client's account while applying the required validation.
-
-### 🔁 Transfer
-
-Transfer money between clients and maintain a complete transaction record.
+Exchange operations are stored in the database so historical currency transactions can be preserved.
 
 ---
 
-## 🔐 Login & Register
+# 🔐 Authentication & Login History
 
-The authentication module provides:
+The authentication system is connected to the SQL Server database.
 
-* 🔑 User login
-* 👤 Username validation
+### Login Features
+
+* 🔑 Username authentication
 * 🔒 Password validation
+* 🟢 Active user validation
+* 👤 Current user tracking
 * 📝 Login history
 * 🕒 Login date and time
-* 🟢 Active/Inactive user validation
+
+The login history module helps record authentication activity inside the application.
 
 ---
-## 📸 Screenshots
 
-<details>
-<summary>▶️ View All Screenshots</summary>
+# 🛡️ Permissions & Authorization
 
-### 🔐 Login
-![Login](docs/Images/Login.png)
+The application uses permission-based access control.
 
-### 👤 Manage Clients
-![Manage Clients](docs/Images/ManageClient.png)
+Users can have different permissions depending on their assigned access.
 
-### 👥 Manage Users
-![Manage Users](docs/Images/ManageUsers.png)
+### Protected Areas
 
-### 💰 Currency Management
-![Currency Management](docs/Images/CurrencyManagement.png)
+```text
+👤 Manage Clients
+👥 Manage Users
+📝 Login Register
+💰 Transactions
+💱 Currency Exchange
+```
 
-### 💳 Transactions Management
-![Transactions Management](docs/Images/TransactionsManagementScreen.png)
-
-### 🏠 Main Menu
-![Main Menu](docs/Images/MainMenuScreen.png)
-
-### ➕ Add User
-![Add User](docs/Images/AddUserScreen.png)
-
-### 📝 Login Register
-![Login Register](docs/Images/LoginRegister.png)
-
-</details>
+The application checks the current user's permissions before allowing access to protected modules.
 
 ---
 
 # 🏗️ Architecture
 
-The application follows **Three-Tier Architecture** to separate responsibilities and keep the code organized and maintainable.
+V2.2.0 follows **Three-Tier Architecture** to separate responsibilities and keep the application organized, maintainable, and easier to extend.
 
 ```mermaid
 flowchart TD
+
     UI["🖥️ Presentation Layer<br/>Windows Forms"]
+
     BL["⚙️ Business Layer<br/>Business Logic"]
+
     DAL["🗄️ Data Access Layer<br/>ADO.NET"]
+
     DB[("💾 SQL Server<br/>BankProject Database")]
 
     UI --> BL
@@ -202,50 +361,51 @@ flowchart TD
     DAL --> DB
 ```
 
-### 🖥️ Presentation Layer
+---
+
+## 🖥️ Presentation Layer
 
 Responsible for:
 
-* User Interface
 * Windows Forms
+* User Interface
 * User interaction
-* Input validation
-* Displaying data
-* Calling the Business Layer
-
-Located in:
+* Input handling
+* Displaying information
+* Calling Business Layer methods
 
 ```text
 Project/
 ```
 
-### ⚙️ Business Layer
+---
+
+## ⚙️ Business Layer
 
 Responsible for:
 
 * Business rules
 * Application logic
+* Validation
 * Processing operations
 * Connecting the UI with the Data Access Layer
-
-Located in:
 
 ```text
 BusinessLayer/
 ```
 
-### 🗄️ Data Access Layer
+---
+
+## 🗄️ Data Access Layer
 
 Responsible for:
 
 * SQL Server communication
-* ADO.NET operations
-* SQL commands
-* Database queries
+* ADO.NET
+* SQL queries
 * CRUD operations
+* Database operations
 * Database initialization
-
-Located in:
 
 ```text
 DataAccessLayer/
@@ -255,7 +415,7 @@ DataAccessLayer/
 
 # 🔄 Application Flow
 
-For example, when a client performs a deposit:
+A typical operation follows this flow:
 
 ```text
 User
@@ -263,30 +423,50 @@ User
  ▼
 Presentation Layer
  │
- │  Deposit Request
  ▼
 Business Layer
  │
- │  Validate Business Rules
  ▼
 Data Access Layer
  │
- │  Execute SQL / ADO.NET
+ ▼
+ADO.NET
+ │
  ▼
 SQL Server
  │
- │  Save Transaction
  ▼
 Database
 ```
 
-This separation makes the system easier to:
+For example, a deposit operation:
 
-* Maintain
-* Debug
-* Extend
-* Test
-* Understand
+```text
+User
+ │
+ ▼
+Deposit Form
+ │
+ ▼
+Business Logic
+ │
+ ▼
+Validate Deposit
+ │
+ ▼
+Data Access Layer
+ │
+ ▼
+ADO.NET
+ │
+ ▼
+SQL Server
+ │
+ ▼
+Update Account Balance
+```
+
+This separation keeps database operations away from the user interface and business rules.
 
 ---
 
@@ -294,7 +474,7 @@ This separation makes the system easier to:
 
 The application uses:
 
-**SQL Server**
+## SQL Server
 
 Database name:
 
@@ -302,31 +482,42 @@ Database name:
 BankProject
 ```
 
-The database SQL script is included in:
+The database script is included in:
 
 ```text
 Database/
+└── BankProject.sql
 ```
 
-The database contains the required:
+The database is designed to support the different modules of the banking system, including:
 
-* Tables
-* Relationships
+* 👤 Persons
+* 👤 Clients
+* 👥 Users
+* 🌍 Countries
+* 💱 Currencies
+* 🔄 Currency Exchange
+* 📝 Login Register
+* 💰 Transactions
+* 🔁 Transfers
+
+The database uses relational database concepts such as:
+
 * Primary Keys
 * Foreign Keys
+* Relationships
 * Constraints
-* Initial Data
-* Banking data
-* Transaction records
-* Currency information
+* Identity Columns
+* CRUD Operations
+* SQL Queries
 
 ---
 
-## ⚡ Automatic Database Initialization
+# ⚡ Automatic Database Initialization
 
-The project includes a database initialization mechanism.
+One of the important improvements in V2.2.0 is the automatic database initialization mechanism.
 
-When the application starts:
+When the application starts, it checks whether the required database exists.
 
 ```text
 Application Starts
@@ -346,41 +537,43 @@ Does BankProject Exist?
     │  Create Database
     │     │
     │     ▼
-    │  Insert Initial Data
+    │  Initialize Data
     │
     ▼
 Start Application
 ```
 
-Therefore, when another developer clones the repository, the application can create the required database automatically if it does not already exist.
+This makes the project easier to set up after cloning the repository.
+
+The included SQL script can be used to create the required database structure and initial data.
 
 ---
 
 # 🛠️ Technologies
 
-| Technology               | Usage                      |
-| ------------------------ | -------------------------- |
-| **C#**                   | Main programming language  |
-| **.NET Framework 4.7.2** | Application framework      |
-| **Windows Forms**        | Desktop UI                 |
-| **ADO.NET**              | Database access            |
-| **SQL Server**           | Database                   |
-| **T-SQL**                | SQL scripting              |
-| **Guna UI2**             | Modern UI components       |
-| **FontAwesome.Sharp**    | Icons                      |
-| **Visual Studio**        | Development                |
-| **Git**                  | Version Control            |
-| **GitHub**               | Repository & Collaboration |
+| Technology                  | Purpose                   |
+| :-------------------------- | :------------------------ |
+| **C#**                      | Main programming language |
+| **.NET Framework 4.7.2**    | Application framework     |
+| **Windows Forms**           | Desktop User Interface    |
+| **ADO.NET**                 | Database access           |
+| **SQL Server**              | Relational database       |
+| **T-SQL**                   | Database scripting        |
+| **Three-Tier Architecture** | Application architecture  |
+| **Guna UI2**                | UI components             |
+| **FontAwesome.Sharp**       | Icons                     |
+| **Visual Studio**           | Development environment   |
+| **Git**                     | Version control           |
+| **GitHub**                  | Repository hosting        |
 
 ---
 
 # 📂 Project Structure
 
 ```text
-My-Bank-Project/
+My-Bank-Project-V2.2.0/
 │
 ├── 📁 BusinessLayer/
-│   ├── BusinessLayer.csproj
 │   ├── clsClients.cs
 │   ├── clsCountry.cs
 │   ├── clsCurrencyExchange.cs
@@ -392,7 +585,6 @@ My-Bank-Project/
 │   └── clsUsers.cs
 │
 ├── 📁 DataAccessLayer/
-│   ├── DataAccessLayer.csproj
 │   ├── DatabaseInitializer.cs
 │   ├── DataAccessSettings.cs
 │   ├── clsCountryDataAccess.cs
@@ -409,23 +601,15 @@ My-Bank-Project/
 │   └── BankProject.sql
 │
 ├── 📁 Project/
-│   ├── Images/
-│   ├── Resources/
-│   ├── Properties/
+│   ├── 📁 Images/
+│   ├── 📁 Resources/
+│   ├── 📁 Properties/
 │   ├── App.config
 │   ├── packages.config
 │   └── Windows Forms
 │
 ├── 📁 docs/
-│   └── Images/
-│       ├── AddUserScreen.png
-│       ├── CurrencyManagement.png
-│       ├── Login.png
-│       ├── LoginRegister.png
-│       ├── MainMenuScreen.png
-│       ├── ManageClient.png
-│       ├── ManageUsers.png
-│       └── TransactionsManagementScreen.png
+│   └── 📁 Images/
 │
 ├── 📁 packages/
 │   ├── FontAwesome.Sharp.6.6.0/
@@ -440,35 +624,90 @@ My-Bank-Project/
 
 ---
 
+# 📸 Screenshots
+
+<details>
+<summary>▶️ <strong>View All Screenshots</strong></summary>
+
+<br>
+
+### 🔐 Login
+
+![Login](docs/Images/Login.png)
+
+---
+
+### 👤 Manage Clients
+
+![Manage Clients](docs/Images/ManageClient.png)
+
+---
+
+### 👥 Manage Users
+
+![Manage Users](docs/Images/ManageUsers.png)
+
+---
+
+### 💱 Currency Management
+
+![Currency Management](docs/Images/CurrencyManagement.png)
+
+---
+
+### 💳 Transactions Management
+
+![Transactions Management](docs/Images/TransactionsManagementScreen.png)
+
+---
+
+### 🏠 Main Menu
+
+![Main Menu](docs/Images/MainMenuScreen.png)
+
+---
+
+### ➕ Add User
+
+![Add User](docs/Images/AddUserScreen.png)
+
+---
+
+### 📝 Login Register
+
+![Login Register](docs/Images/LoginRegister.png)
+
+</details>
+
+---
+
 # 🚀 Getting Started
 
 ## 1️⃣ Requirements
 
-Before running the project, install:
+Before running the project, make sure you have:
 
 * Windows
 * Visual Studio
 * .NET Framework 4.7.2 Developer Pack
 * SQL Server
-* SQL Server Management Studio *(recommended)*
+* Git
+
+SQL Server Management Studio is recommended for inspecting and managing the database.
 
 ---
 
 ## 2️⃣ Clone the Repository
 
-Open a terminal and run:
-
 ```bash
-git clone https://github.com/aimanameenmohammed/My-Bank-Project.git
+git clone https://github.com/aimanameenmohammed/My-Bank-Project-V2.2.0.git
 ```
 
 Then:
 
 ```bash
-cd My-Bank-Project
+cd My-Bank-Project-V2.2.0
 ```
-
-Or simply use **GitHub → Code → Clone**.
 
 ---
 
@@ -480,26 +719,13 @@ Open the solution in Visual Studio:
 BankProject.sln
 ```
 
-> ℹ️ The repository contains two solution files. Use the solution that contains the complete project structure and references.
+If multiple solution files are present, use the solution containing the complete application structure and project references.
 
 ---
 
-## 4️⃣ Restore Packages
+## 4️⃣ Restore Dependencies
 
-The project uses:
-
-```text
-Guna.UI2.WinForms 2.0.4.8
-FontAwesome.Sharp 6.6.0
-```
-
-The package configuration is available in:
-
-```text
-Project/packages.config
-```
-
-If Visual Studio does not restore the packages automatically:
+If Visual Studio does not automatically restore the required packages:
 
 ```text
 Right Click Solution
@@ -511,22 +737,15 @@ Restore NuGet Packages
 
 ## 5️⃣ Configure SQL Server
 
-Before running the application, make sure SQL Server is installed and running.
+Make sure SQL Server is installed and running.
 
-The Data Access Layer contains the connection configuration:
+Check the database connection configuration inside the Data Access Layer and make sure it matches your local SQL Server environment.
 
-```text
-DataAccessLayer/
-└── DataAccessSettings.cs
-```
-
-Make sure the connection string matches your local SQL Server configuration.
-
-> ⚠️ For a public repository, never use real production credentials inside source code. Use local/demo credentials or environment-based configuration for production applications.
+> ⚠️ Never use real production credentials in a public repository.
 
 ---
 
-## 6️⃣ Build
+## 6️⃣ Build the Solution
 
 In Visual Studio:
 
@@ -536,9 +755,11 @@ Build
 Rebuild Solution
 ```
 
+Make sure the solution builds successfully.
+
 ---
 
-## 7️⃣ Run
+## 7️⃣ Run the Application
 
 Press:
 
@@ -549,7 +770,9 @@ F5
 or:
 
 ```text
-Debug → Start Debugging
+Debug
+   ↓
+Start Debugging
 ```
 
 The application should start from the Login screen.
@@ -558,165 +781,299 @@ The application should start from the Login screen.
 
 # 🔐 Demo Login
 
-For testing the application, use the following demo account:
+Use the demo account configured in the project for local testing.
 
 ```text
 Username: Aiman
 Password: 123
 ```
 
-> 🔒 **Demo account only:** This credential is intended for testing the application locally. Do not use it as a real banking credential or production password.
+> ⚠️ This account is intended for demonstration and local testing only.
 
 ---
 
 # 📦 Dependencies
 
-The project uses the following packages:
-
-### Guna UI2
+## Guna UI2
 
 ```text
 Guna.UI2.WinForms
 Version: 2.0.4.8
 ```
 
-### FontAwesome.Sharp
+## FontAwesome.Sharp
 
 ```text
 FontAwesome.Sharp
 Version: 6.6.0
 ```
 
-These dependencies are declared through `packages.config`.
+The project configuration contains the required package information.
 
 ---
 
 # 🧠 Concepts Applied
 
-This project combines several important software development concepts:
+V2.2.0 combines several important software development concepts.
 
-* 🧩 Object-Oriented Programming
-* 🏗️ Three-Tier Architecture
-* 🧹 Clean Code
-* 🔌 ADO.NET
-* 🗄️ SQL Server
-* 🔑 Primary & Foreign Keys
-* 🔄 CRUD Operations
-* 🛡️ Parameterized SQL Queries
-* 🗑️ Soft Delete
-* 🔐 Authentication
-* 👥 User Management
-* 💰 Financial Transactions
-* 💱 Currency Exchange
-* 📝 Transaction History
-* 📊 DataGridView
-* 🖼️ Image Management
-* ✅ Data Validation
-* 🔎 Search & Filtering
-* 🧱 Separation of Concerns
+### 💻 Programming
+
+* C#
+* Object-Oriented Programming
+* Classes & Objects
+* Encapsulation
+* Abstraction
+* Static Members
+* Collections
+* Enums
+
+### 🗄️ Database
+
+* SQL Server
+* T-SQL
+* Tables
+* Primary Keys
+* Foreign Keys
+* Relationships
+* Constraints
+* Identity Columns
+* CRUD Operations
+* Database Initialization
+
+### 🔌 Data Access
+
+* ADO.NET
+* SQL Commands
+* Parameterized Queries
+* Data Access Layer
+* Separation of Database Logic
+
+### 🏗️ Architecture
+
+* Three-Tier Architecture
+* Separation of Concerns
+* Presentation Layer
+* Business Layer
+* Data Access Layer
+
+### 🔐 Security & Access
+
+* Authentication
+* Authorization
+* User Permissions
+* Active / Inactive Users
+* Login History
+
+### 💰 Banking Logic
+
+* Deposits
+* Withdrawals
+* Transfers
+* Currency Exchange
+* Exchange History
+* Balance Management
 
 ---
 
 # 🎯 Project Goals
 
-The main goals of the project were:
+The main goals of V2.2.0 were:
 
-### 1. Apply learned concepts
+### 1️⃣ Move from Files to Database
 
-Turn theoretical knowledge into a complete practical application.
+Replace file-based persistence with a relational SQL Server database.
 
-### 2. Practice database development
+### 2️⃣ Learn ADO.NET
 
-Work with:
+Practice connecting a C# application to SQL Server and performing database operations.
 
-* SQL Server
-* Tables
-* Relationships
-* Queries
-* Constraints
-* ADO.NET
+### 3️⃣ Apply Three-Tier Architecture
 
-### 3. Practice software architecture
-
-Apply **Three-Tier Architecture** and separate:
+Separate the application into:
 
 ```text
-UI
-↓
-Business Logic
-↓
+Presentation
+     ↓
+Business
+     ↓
 Data Access
-↓
+     ↓
 Database
 ```
 
-### 4. Build a realistic application
+### 4️⃣ Improve Maintainability
 
-Instead of creating isolated exercises, combine multiple modules into one real-world style system.
+Separating responsibilities makes the application easier to:
 
----
+* Maintain
+* Debug
+* Extend
+* Understand
+* Improve
 
-# 🔮 Future Improvements
+### 5️⃣ Build a Realistic Banking Application
 
-Possible future improvements include:
-
-* 📊 Advanced financial dashboards
-* 📄 PDF reports
-* 📊 Excel export
-* 🔐 Improved security
-* 👥 Advanced role-based permissions
-* 📈 Advanced reporting
-* 🧪 Unit testing
-* 📝 Audit logging
-* ⚙️ Externalized configuration
-* 🌐 Multi-language support
-* 🎨 Additional UI/UX improvements
+Combine programming, database development, architecture, authentication, authorization, and financial operations in one practical project.
 
 ---
 
-# 🙏 Special Thanks
+# 🔄 Project Evolution
 
-Special thanks and appreciation to:
+V2.2.0 is part of a larger Bank Project development journey.
 
-### Dr. Mohammed Abu-Hadhoud
+```text
+                         🏦 BANK PROJECT
+                                │
+                                ▼
+                       ┌─────────────────┐
+                       │   C++ V1.0.0    │
+                       └────────┬────────┘
+                                │
+                                ▼
+                       ┌─────────────────┐
+                       │   C++ V1.1.0    │
+                       └────────┬────────┘
+                                │
+                                ▼
+                       ┌─────────────────┐
+                       │   C++ V1.2.0    │
+                       └────────┬────────┘
+                                │
+                                ▼
+                       ┌─────────────────┐
+                       │   C++ V2.0.0    │
+                       └────────┬────────┘
+                                │
+                                │ 🔄 Rebuilt in C#
+                                ▼
+                       ┌─────────────────┐
+                       │   C# V2.1.0     │
+                       │ Windows Forms   │
+                       │ File Storage    │
+                       └────────┬────────┘
+                                │
+                                │ 🚀 Major Upgrade
+                                ▼
+                       ┌─────────────────┐
+                       │   C# V2.2.0     │
+                       │ Windows Forms   │
+                       │ ADO.NET         │
+                       │ SQL Server      │
+                       │ Three-Tier      │
+                       └─────────────────┘
+```
 
-for his great efforts and for the **Programming Advices** roadmap that played a major role in this learning journey.
+### ⬅️ Previous Version
 
-This project was developed after completing **Course 18**, with the goal of applying the concepts learned throughout the journey in one practical project.
+**Bank Project V2.1.0**
 
-The development process also took place alongside university exams, making the project an additional experience in:
+C# • Windows Forms • OOP • File-Based Storage
 
-* Time management
-* Problem solving
-* Consistency
-* Continuous learning
-* Learning by building
+[⬅️ View Bank Project V2.1.0](https://github.com/aimanameenmohammed/Bank-Project-V2.1.0)
+
+### 🟢 Current Version
+
+**Bank Project V2.2.0**
+
+C# • Windows Forms • ADO.NET • SQL Server • Three-Tier Architecture
+
+[🏦 View Bank Project V2.2.0](https://github.com/aimanameenmohammed/My-Bank-Project-V2.2.0)
 
 ---
 
-# 🌱 Learning By Building
+# 📅 Development Timeline
 
-This project represents one step in a continuous learning journey.
+The projects were developed at different times and later uploaded to GitHub.
 
-The goal is not simply to finish a project, but to continuously:
+| Version    | Technology |      Development Period     |
+| :--------- | :--------: | :-------------------------: |
+| **V1.0.0** |     C++    | **2025/12/01 → 2025/12/04** |
+| **V1.1.0** |     C++    | **2025/12/05 → 2025/12/10** |
+| **V1.2.0** |     C++    | **2026/01/05 → 2026/01/10** |
+| **V2.0.0** |     C++    | **2026/02/05 → 2026/02/20** |
+| **V2.1.0** |     C#     |      Previous C# stage      |
+| **V2.2.0** |     C#     | Database-driven final stage |
+
+> **Development dates represent the actual development period of each version, not the date on which the project was uploaded to GitHub.**
+
+---
+
+# 🎓 Learning Journey
+
+V2.2.0 represents an important step in my software development journey.
+
+The project demonstrates the transition from practicing individual programming concepts to combining them into a complete application.
+
+The development approach can be summarized as:
 
 ```text
 Learn
+  ↓
+Understand
   ↓
 Practice
   ↓
 Build
   ↓
-Make Mistakes
+Debug
   ↓
-Fix
+Refactor
   ↓
 Improve
   ↓
-Build Better
+Build Again
 ```
 
-> **Every project is another step toward becoming a better developer. 🚀**
+Through this project, I practiced:
+
+* C#
+* C++
+* Object-Oriented Programming
+* Windows Forms
+* SQL Server
+* ADO.NET
+* Three-Tier Architecture
+* Database Design
+* CRUD Operations
+* Authentication
+* Authorization
+* Financial Transactions
+* Currency Exchange
+* Data Validation
+* Clean Code
+* Separation of Concerns
+* Debugging
+* Problem Solving
+
+---
+
+# 🔮 Future Improvements
+
+Although V2.2.0 represents the final stage of this Bank Project series, the knowledge gained from the project provides a strong foundation for future applications.
+
+Possible future directions include:
+
+* 🧪 Automated Testing
+* 📊 Advanced Reporting
+* 📄 PDF Reports
+* 📈 Data Visualization
+* 🔐 Stronger Security
+* 🌐 Web-Based Applications
+* ☁️ Cloud-Based Systems
+* 🏗️ Modern Application Architectures
+* 📱 Cross-Platform Applications
+
+---
+
+# 🙏 Special Thanks
+
+A special thanks and appreciation goes to:
+
+## Dr. Mohammed Abu-Hadhoud
+
+for his valuable teaching, practical programming content, and the **Programming Advices** roadmap.
+
+The project-based learning approach played an important role in transforming programming concepts into practical software applications.
 
 ---
 
@@ -724,7 +1081,7 @@ Build Better
 
 This project is licensed under the **MIT License**.
 
-See the [LICENSE](LICENSE) file for details.
+[📄 View the LICENSE file](LICENSE)
 
 ---
 
@@ -742,24 +1099,50 @@ If you found this project useful or interesting:
 
 ---
 
-<p align="center">
+# 👨‍💻 Author
 
-### 🏦 Bank Management System
+<div align="center">
+
+## **Aiman Ameen Mohammed**
+
+**Software Developer | C# | C++ | .NET | Database Development**
+
+<br>
+
+This project is part of my ongoing programming journey focused on learning through practical projects, building real applications, solving problems, and continuously improving software development skills.
+
+<br>
+
+[![GitHub](https://img.shields.io/badge/GitHub-aimanameenmohammed-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/aimanameenmohammed)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aiman%20Ameen%20Mohammed-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/aiman-ameen-2548673a8/)
+
+</div>
+
+---
+
+<div align="center">
+
+## 🏦 Bank Project V2.2.0
+
+### From File-Based Storage → Database-Driven Architecture
 
 **C# • ADO.NET • SQL Server • Three-Tier Architecture**
 
 <br>
 
-Built with ❤️ through continuous learning and practice.
+**Learn • Build • Debug • Improve**
 
 <br><br>
 
-⭐ **Learning by Building** ⭐
+[⬅️ V2.1.0](https://github.com/aimanameenmohammed/Bank-Project-V2.1.0)
+  •  
+[🏦 GitHub Profile](https://github.com/aimanameenmohammed)
+  •  
+[📄 LICENSE](LICENSE)
 
-</p>
+<br><br>
 
----
+<a href="#-bank-project--v220">⬆️ Back to Top</a>
 
-<p align="center">
-  <a href="#-about-the-project">⬆️ Back to Top</a>
-</p>
+</div>
