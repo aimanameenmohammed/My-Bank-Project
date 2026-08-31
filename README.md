@@ -684,13 +684,13 @@ My-Bank-Project-V2.2.0/
 
 # 🎥 Project Demonstration
 
-The project was also presented on LinkedIn, showcasing the development and implementation of **Bank Project V2.2.0** and its transition to a database-driven architecture using **C#, ADO.NET, SQL Server, and Three-Tier Architecture**.
+The project was also presented on LinkedIn, showcasing the development and implementation of **Bank Project V2.2.0** using **C#, .NET, ADO.NET, SQL Server, and Three-Tier Architecture**.
 
 <div align="center">
 
 ### 🔗 View the Project Demonstration
 
-<a href="https://www.linkedin.com/posts/aiman-ameen-2548673a8_csharp-dotnet-winforms-activity-7491265475604119552-ZKV0" target="_blank">
+<a href="https://www.linkedin.com/posts/aiman-ameen-2548673a8_csharp-dotnet-sqlserver-activity-7477288481598279681-Db2j" target="_blank">
 
 **🚀 View Bank Project V2.2.0 on LinkedIn**
 
@@ -699,7 +699,6 @@ The project was also presented on LinkedIn, showcasing the development and imple
 </div>
 
 ---
-
 # 🚀 Getting Started
 
 ## 1️⃣ Requirements
@@ -1010,8 +1009,8 @@ The projects were developed at different times and later uploaded to GitHub.
 | **V1.1.0** |     C++    | **2025/12/05 → 2025/12/10** |
 | **V1.2.0** |     C++    | **2026/01/05 → 2026/01/10** |
 | **V2.0.0** |     C++    | **2026/02/05 → 2026/02/20** |
-| **V2.1.0** |     C#     |      Previous C# stage      |
-| **V2.2.0** |     C#     | Database-driven final stage |
+| **V2.1.0** |     C#     | **2026/03/18 → 2026/03/28** |
+| **V2.2.0** |     C#     | **2026/06/19 → 2026/06/29** |
 
 > **Development dates represent the actual development period of each version, not the date on which the project was uploaded to GitHub.**
 
